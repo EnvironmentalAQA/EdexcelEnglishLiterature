@@ -16,7 +16,7 @@ SHX = ["Component 1 Section A: one of two questions on your play (35 marks).", "
        "Write about the play as drama – staging, structure, dramatic irony."]
 DRX = ["Component 1 Section B: one of two questions on your play (25 marks).", "AO1, AO2 and AO3 – no critical reading required.", "Treat the text as a play in performance."]
 PRX = ["Component 2: one of two questions on your theme (40 marks), comparing your two texts – one pre-1900.", "AO1–AO4; comparison (AO4) carries real weight.",
-       "Closed book: learn short quotations from both texts."]
+       "Open book (clean copies), but time is short: know where key passages are and learn short quotations from both texts."]
 POX = ["Component 3 Section B: one of two questions on your poet or movement (30 marks).", "Discuss the named poem and one other of your choice that lets you compare.",
        "AO1, AO2 and AO3."]
 

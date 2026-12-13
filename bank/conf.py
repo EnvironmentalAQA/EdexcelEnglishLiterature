@@ -54,8 +54,8 @@ MOCK_HOW = "Answer ONE question (EITHER (a) OR (b)) on the text you studied in e
 SEARCH_PLACEHOLDER = "e.g. Iago, Blanche, Frankenstein, Larkin, Wife of Bath, guilt, setting"
 BUILDER_EXAMPLE = "1A Shakespeare"
 BUILDER_DEFAULT = 60
-SPEC_NOTE = ("Three exams (30%, 20%, 30%) and a comparative coursework essay (20%). Texts are not taken into the exams (closed book); Component 3 "
-             "provides a source booklet with the unseen poem and the named poems.")
+SPEC_NOTE = ("Three exams (30%, 20%, 30%) and a comparative coursework essay (20%). All three exams are open book: clean (unannotated) copies of the set texts are taken in; Component 3 "
+             "also prints the unseen poem.")
 
 TECH = {
     "intro": "How 9ET0 essays are marked by assessment objectives, and what each component rewards.",
