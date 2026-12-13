@@ -212,6 +212,6 @@ DEEP = [
                  ("Hosseini gives the same fatalism to Nana, whose warning to Mariam, <i>“Like a compass needle that points north, a man's accusing finger always finds a woman. Always.”</i>, frames the whole novel; the simile makes blame as natural and inevitable as magnetism.", "Integrated pivot to Text B in the same paragraph, with close analysis of the simile (AO4 and AO2)."),
                  ("Yet the endings differ in tone. Hardy closes with bitter irony, <i>“the President of the Immortals… had ended his sport with Tess”</i>, whereas Mariam's execution is reframed as a choice: <i>“a legitimate end to a life of illegitimate beginnings.”</i> Writing in 2007 about Taliban-ruled Afghanistan, Hosseini allows his heroine an agency that Hardy, constrained by the 1890s double standard, grants only through his narrator's anger.", "Evaluative difference supported by context for both texts (AO3) and a judgement about each author's purpose."),
              ], "This is what ‘sustained comparison’ looks like: both texts in every paragraph, with context explaining the differences."),
-             ("tip", "Component 2 is closed book. Learn 10 to 12 short quotations per novel, grouped by theme, so you can drop them into any question."),
+             ("tip", "Component 2 is open book (clean copies of both novels), but there is little time to search, so learn 10 to 12 short quotations per novel, grouped by theme, so you can drop them into any question."),
          ]),
 ]

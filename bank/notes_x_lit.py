@@ -41,7 +41,7 @@ TOP = {
     "P": ("Writing for Level 5 (comparative prose, 40 marks)", [
         "AO4 (comparison) is weighted heavily: compare **in every paragraph**, using connectives that show judgement (whereas, more bleakly, unlike).",
         "Compare **methods** (narrative voice, structure, setting, symbol, genre conventions), not just what happens.",
-        "The closed-book exam rewards a bank of short, flexible quotations from both texts – ten to fifteen per text.",
+        "The exam is open book (clean copies), but there is no time to hunt: a bank of short, flexible quotations from both texts, ten to fifteen per text, still pays.",
         "AO3: contrast the contexts of the pre-1900 and the post-1900 text and use them to explain differences in the writers' choices.",
         "Open with a thesis that answers the question for both texts; end with a weighed comparative judgement."]),
     "A": ("Writing for Level 5 (Poems of the Decade, 30 marks)", [
@@ -53,7 +53,7 @@ TOP = {
     "B": ("Writing for Level 5 (specified poetry, 30 marks)", [
         "Answer on the **named poem** and one other well-chosen poem from the selection; choose the second poem for contrast as well as similarity.",
         "AO2 and AO3 carry the weight: close analysis of form, metre, sound and imagery, and context that explains the poet's choices.",
-        "Ground claims in short quotations – the text is open book only in some years, so check what your centre allows and learn key lines anyway.",
+        "Ground claims in short quotations – the exam is open book (clean copies of the poems), but knowing key lines saves time.",
         "Build a line of argument across both poems rather than analysing them one after the other.",
         "Finish with a judgement on how the poems' methods shape the theme named in the question."]),
     "C": ("Writing for the top band (coursework, 60 marks)", [
